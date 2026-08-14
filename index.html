@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Undangan Pernikahan — Adat Dayak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ TALAWANG REVEAL OVERLAY (signature animation) ============ -->
+<div id="talawang-overlay">
+  <div class="panel left">
+    <svg viewBox="0 0 200 800" preserveAspectRatio="xMaxYMid slice">
+      <path d="M200 0 L120 100 Q80 200 120 300 Q160 400 100 500 Q60 600 120 700 L200 800 Z"
+            fill="none" stroke="#C89B3C" stroke-width="3"/>
+      <path d="M200 60 Q140 160 170 260 Q190 360 150 460 Q120 560 170 660 L200 740"
+            fill="none" stroke="#C89B3C" stroke-width="1.5" opacity="0.6"/>
+    </svg>
+  </div>
+  <div class="panel right">
+    <svg viewBox="0 0 200 800" preserveAspectRatio="xMinYMid slice">
+      <path d="M0 0 L80 100 Q120 200 80 300 Q40 400 100 500 Q140 600 80 700 L0 800 Z"
+            fill="none" stroke="#C89B3C" stroke-width="3"/>
+      <path d="M0 60 Q60 160 30 260 Q10 360 50 460 Q80 560 30 660 L0 740"
+            fill="none" stroke="#C89B3C" stroke-width="1.5" opacity="0.6"/>
+    </svg>
+  </div>
+</div>
+
+<div class="stage">
+
+  <!-- ============ COVER ============ -->
+  <section class="cover" id="cover">
+    <div class="eyebrow">Undangan Pernikahan</div>
+    <div class="hornbill-divider" aria-hidden="true">
+      <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M30 6 C22 6 16 14 16 22 C16 30 22 34 22 40 L18 48 M22 40 L26 48 M30 6 C38 6 44 14 44 22 C44 30 38 34 38 40 L42 48 M38 40 L34 48"
+              stroke="#C89B3C" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="30" cy="16" r="2.2" fill="#C89B3C"/>
+      </svg>
+    </div>
+    <h1 class="cover-names" id="cover-names">Danum &amp; Ranying</h1>
+    <div class="divider"></div>
+    <div class="cover-guest">
+      Kepada Yth. Bapak/Ibu/Saudara/i
+      <strong id="guest-name">Tamu Undangan</strong>
+    </div>
+    <button class="btn-open" id="btn-open">Buka Undangan</button>
+  </section>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="eyebrow">The Wedding Of</div>
+    <h1 class="hero-couple-names" id="hero-names">Danum<br/>&amp;<br/>Ranying</h1>
+    <div class="hero-date" id="hero-date">12 . 09 . 2026</div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ QUOTE ============ -->
+  <section class="quote-section reveal">
+    <p id="quote-text">"Belom Bahadat" — hidup harus beradat, saling menghormati dan menjaga keharmonisan, sebagaimana adat leluhur Dayak mengajarkan tentang ikatan yang suci antara dua insan.</p>
+    <div class="quote-source" id="quote-source">Falsafah Hidup Dayak</div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ COUPLE ============ -->
+  <section id="couple">
+    <div class="eyebrow">Mempelai</div>
+    <h2>Kami Yang Berbahagia</h2>
+
+    <div class="couple-card reveal" style="margin-top:36px;">
+      <img class="couple-photo" id="groom-photo" src="assets/groom.jpg" alt="Foto mempelai pria" />
+      <div class="couple-name" id="groom-name">Danum Ambo Petrus</div>
+      <div class="couple-parents" id="groom-parents">Putra dari Bapak Petrus Ngau &amp; Ibu Yuliana Bawi</div>
+    </div>
+
+    <div class="ampersand">&amp;</div>
+
+    <div class="couple-card reveal">
+      <img class="couple-photo" id="bride-photo" src="assets/bride.jpg" alt="Foto mempelai wanita" />
+      <div class="couple-name" id="bride-name">Ranying Anastasia Dewi</div>
+      <div class="couple-parents" id="bride-parents">Putri dari Bapak Ambrosius Tinggang &amp; Ibu Maria Rina</div>
+    </div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section id="countdown-section" class="reveal">
+    <div class="eyebrow">Save The Date</div>
+    <h2>Hitung Mundur</h2>
+    <div class="countdown-grid">
+      <div class="countdown-cell"><span class="countdown-num" id="cd-days">00</span><span class="countdown-label">Hari</span></div>
+      <div class="countdown-cell"><span class="countdown-num" id="cd-hours">00</span><span class="countdown-label">Jam</span></div>
+      <div class="countdown-cell"><span class="countdown-num" id="cd-mins">00</span><span class="countdown-label">Menit</span></div>
+      <div class="countdown-cell"><span class="countdown-num" id="cd-secs">00</span><span class="countdown-label">Detik</span></div>
+    </div>
+    <a class="btn-calendar" id="btn-calendar" href="#" target="_blank" rel="noopener">+ Tambah ke Google Calendar</a>
+  </section>
+
+  <!-- ============ EVENTS (diisi otomatis dari data-config.js) ============ -->
+  <section id="events-section">
+    <div class="eyebrow">Rangkaian Acara</div>
+    <h2>Waktu &amp; Tempat</h2>
+    <div id="events-container" style="margin-top:30px;"></div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery-section" class="reveal">
+    <div class="eyebrow">Galeri</div>
+    <h2>Kisah Kami</h2>
+    <div class="gallery-grid" id="gallery-container"></div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ GIFT ============ -->
+  <section id="gift-section" class="reveal">
+    <div class="eyebrow">Tanda Kasih</div>
+    <h2>Wedding Gift</h2>
+    <p id="gift-intro" style="font-size:14px; color:var(--bone-dim); margin-top:14px;"></p>
+    <div class="gift-box">
+      <div class="gift-bank" id="gift-bank-name"></div>
+      <div class="gift-account" id="gift-account-number"></div>
+      <div id="gift-account-holder" style="font-size:13px;color:var(--bone-dim);"></div>
+      <button class="btn-copy" id="btn-copy-account">Salin Nomor Rekening</button>
+      <div class="gift-address">
+        <div id="gift-address-recipient" style="color:var(--bone);"></div>
+        <div id="gift-address-detail"></div>
+        <button class="btn-copy" id="btn-copy-address" style="margin-top:10px;">Salin Alamat</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ RSVP ============ -->
+  <section id="rsvp-section" class="reveal">
+    <div class="eyebrow">RSVP</div>
+    <h2>Konfirmasi Kehadiran</h2>
+    <p style="font-size:13px;color:var(--bone-dim);margin-top:10px;">
+      Mohon konfirmasi kehadiran serta doa restu Bapak/Ibu/Saudara/i.
+    </p>
+
+    <form class="rsvp-form" id="rsvp-form">
+      <div>
+        <label for="rsvp-name">Nama</label>
+        <input type="text" id="rsvp-name" name="name" required placeholder="Nama Anda" />
+      </div>
+      <div>
+        <label for="rsvp-attendance">Konfirmasi Kehadiran</label>
+        <select id="rsvp-attendance" name="attendance" required>
+          <option value="">Pilih konfirmasi</option>
+          <option value="Hadir">Hadir</option>
+          <option value="Tidak Hadir">Tidak Hadir</option>
+        </select>
+      </div>
+      <div>
+        <label for="rsvp-guests">Jumlah Tamu</label>
+        <select id="rsvp-guests" name="guests">
+          <option value="1">1 orang</option>
+          <option value="2">2 orang</option>
+          <option value="3">3 orang</option>
+          <option value="4">4 orang</option>
+        </select>
+      </div>
+      <div>
+        <label for="rsvp-message">Ucapan &amp; Doa</label>
+        <textarea id="rsvp-message" name="message" required placeholder="Tulis ucapan dan doa untuk kedua mempelai..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit" id="btn-submit">Kirim Ucapan</button>
+      <div class="rsvp-status" id="rsvp-status"></div>
+    </form>
+
+    <div class="wishes-list" id="wishes-list">
+      <!-- diisi otomatis via fetch ke Google Apps Script -->
+    </div>
+  </section>
+
+  <div class="ukiran-border" aria-hidden="true"></div>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="closing reveal">
+    <p id="closing-blessing">"Tabe salamat lingu nalatai" — semoga senantiasa dalam keselamatan dan kedamaian panjang umur.</p>
+    <div class="note" id="closing-note">Atas kehadiran serta doa restu Bapak/Ibu/Saudara/i, kami ucapkan terima kasih.</div>
+    <div class="signature" id="closing-signature">Danum &amp; Ranying</div>
+  </section>
+
+  <footer>Dibuat dengan ♥ — Undangan Adat Dayak</footer>
+
+</div>
+
+<!-- ============ MUSIC TOGGLE ============ -->
+<button id="music-toggle" aria-label="Putar / jeda musik">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#C89B3C" stroke-width="1.4"/><circle cx="12" cy="12" r="2.4" fill="#C89B3C"/></svg>
+</button>
+<audio id="bg-music" loop preload="none">
+  <!-- ganti src dengan file musik pilihan -->
+  <source src="assets/music.mp3" type="audio/mpeg" />
+</audio>
+
+<script src="data-config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
